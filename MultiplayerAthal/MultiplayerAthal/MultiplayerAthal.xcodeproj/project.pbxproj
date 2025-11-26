@@ -1,0 +1,579 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		3FBA00992ED2D57300FE18F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3FBA00832ED2D57200FE18F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3FBA008A2ED2D57200FE18F0;
+			remoteInfo = MultiplayerAthal;
+		};
+		3FBA00A32ED2D57300FE18F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3FBA00832ED2D57200FE18F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3FBA008A2ED2D57200FE18F0;
+			remoteInfo = MultiplayerAthal;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3FBA008B2ED2D57200FE18F0 /* MultiplayerAthal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MultiplayerAthal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FBA00982ED2D57300FE18F0 /* MultiplayerAthalTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MultiplayerAthalTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FBA00A22ED2D57300FE18F0 /* MultiplayerAthalUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MultiplayerAthalUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FBA00BC2ED2DC6200FE18F0 /* simulator_screenshot_7D41221D-7B9C-46E2-B142-7D23458DDC90.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "simulator_screenshot_7D41221D-7B9C-46E2-B142-7D23458DDC90.png"; path = "../../../../../var/folders/9s/p791gjhd4_91bf03730m_mw40000gp/T/simulator_screenshot_7D41221D-7B9C-46E2-B142-7D23458DDC90.png"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3FBA008D2ED2D57200FE18F0 /* MultiplayerAthal */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MultiplayerAthal;
+			sourceTree = "<group>";
+		};
+		3FBA009B2ED2D57300FE18F0 /* MultiplayerAthalTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MultiplayerAthalTests;
+			sourceTree = "<group>";
+		};
+		3FBA00A52ED2D57300FE18F0 /* MultiplayerAthalUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MultiplayerAthalUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3FBA00882ED2D57200FE18F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FBA00952ED2D57300FE18F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FBA009F2ED2D57300FE18F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3FBA00822ED2D57200FE18F0 = {
+			isa = PBXGroup;
+			children = (
+				3FBA008D2ED2D57200FE18F0 /* MultiplayerAthal */,
+				3FBA009B2ED2D57300FE18F0 /* MultiplayerAthalTests */,
+				3FBA00A52ED2D57300FE18F0 /* MultiplayerAthalUITests */,
+				3FBA00BB2ED2DC6200FE18F0 /* Frameworks */,
+				3FBA008C2ED2D57200FE18F0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3FBA008C2ED2D57200FE18F0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3FBA008B2ED2D57200FE18F0 /* MultiplayerAthal.app */,
+				3FBA00982ED2D57300FE18F0 /* MultiplayerAthalTests.xctest */,
+				3FBA00A22ED2D57300FE18F0 /* MultiplayerAthalUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3FBA00BB2ED2DC6200FE18F0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3FBA00BC2ED2DC6200FE18F0 /* simulator_screenshot_7D41221D-7B9C-46E2-B142-7D23458DDC90.png */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3FBA008A2ED2D57200FE18F0 /* MultiplayerAthal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FBA00AC2ED2D57300FE18F0 /* Build configuration list for PBXNativeTarget "MultiplayerAthal" */;
+			buildPhases = (
+				3FBA00872ED2D57200FE18F0 /* Sources */,
+				3FBA00882ED2D57200FE18F0 /* Frameworks */,
+				3FBA00892ED2D57200FE18F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3FBA008D2ED2D57200FE18F0 /* MultiplayerAthal */,
+			);
+			name = MultiplayerAthal;
+			packageProductDependencies = (
+			);
+			productName = MultiplayerAthal;
+			productReference = 3FBA008B2ED2D57200FE18F0 /* MultiplayerAthal.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3FBA00972ED2D57300FE18F0 /* MultiplayerAthalTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FBA00AF2ED2D57300FE18F0 /* Build configuration list for PBXNativeTarget "MultiplayerAthalTests" */;
+			buildPhases = (
+				3FBA00942ED2D57300FE18F0 /* Sources */,
+				3FBA00952ED2D57300FE18F0 /* Frameworks */,
+				3FBA00962ED2D57300FE18F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3FBA009A2ED2D57300FE18F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3FBA009B2ED2D57300FE18F0 /* MultiplayerAthalTests */,
+			);
+			name = MultiplayerAthalTests;
+			packageProductDependencies = (
+			);
+			productName = MultiplayerAthalTests;
+			productReference = 3FBA00982ED2D57300FE18F0 /* MultiplayerAthalTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3FBA00A12ED2D57300FE18F0 /* MultiplayerAthalUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FBA00B22ED2D57300FE18F0 /* Build configuration list for PBXNativeTarget "MultiplayerAthalUITests" */;
+			buildPhases = (
+				3FBA009E2ED2D57300FE18F0 /* Sources */,
+				3FBA009F2ED2D57300FE18F0 /* Frameworks */,
+				3FBA00A02ED2D57300FE18F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3FBA00A42ED2D57300FE18F0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3FBA00A52ED2D57300FE18F0 /* MultiplayerAthalUITests */,
+			);
+			name = MultiplayerAthalUITests;
+			packageProductDependencies = (
+			);
+			productName = MultiplayerAthalUITests;
+			productReference = 3FBA00A22ED2D57300FE18F0 /* MultiplayerAthalUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3FBA00832ED2D57200FE18F0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					3FBA008A2ED2D57200FE18F0 = {
+						CreatedOnToolsVersion = 26.1;
+					};
+					3FBA00972ED2D57300FE18F0 = {
+						CreatedOnToolsVersion = 26.1;
+						TestTargetID = 3FBA008A2ED2D57200FE18F0;
+					};
+					3FBA00A12ED2D57300FE18F0 = {
+						CreatedOnToolsVersion = 26.1;
+						TestTargetID = 3FBA008A2ED2D57200FE18F0;
+					};
+				};
+			};
+			buildConfigurationList = 3FBA00862ED2D57200FE18F0 /* Build configuration list for PBXProject "MultiplayerAthal" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3FBA00822ED2D57200FE18F0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3FBA008C2ED2D57200FE18F0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3FBA008A2ED2D57200FE18F0 /* MultiplayerAthal */,
+				3FBA00972ED2D57300FE18F0 /* MultiplayerAthalTests */,
+				3FBA00A12ED2D57300FE18F0 /* MultiplayerAthalUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3FBA00892ED2D57200FE18F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FBA00962ED2D57300FE18F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FBA00A02ED2D57300FE18F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3FBA00872ED2D57200FE18F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FBA00942ED2D57300FE18F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3FBA009E2ED2D57300FE18F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3FBA009A2ED2D57300FE18F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3FBA008A2ED2D57200FE18F0 /* MultiplayerAthal */;
+			targetProxy = 3FBA00992ED2D57300FE18F0 /* PBXContainerItemProxy */;
+		};
+		3FBA00A42ED2D57300FE18F0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3FBA008A2ED2D57200FE18F0 /* MultiplayerAthal */;
+			targetProxy = 3FBA00A32ED2D57300FE18F0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3FBA00AA2ED2D57300FE18F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = appletvos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TVOS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Debug;
+		};
+		3FBA00AB2ED2D57300FE18F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = appletvos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TVOS_DEPLOYMENT_TARGET = 26.1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3FBA00AD2ED2D57300FE18F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RTD.MultiplayerAthal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Debug;
+		};
+		3FBA00AE2ED2D57300FE18F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RTD.MultiplayerAthal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Release;
+		};
+		3FBA00B02ED2D57300FE18F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RTD.MultiplayerAthalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MultiplayerAthal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MultiplayerAthal";
+				TVOS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Debug;
+		};
+		3FBA00B12ED2D57300FE18F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RTD.MultiplayerAthalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MultiplayerAthal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MultiplayerAthal";
+				TVOS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
+		3FBA00B32ED2D57300FE18F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RTD.MultiplayerAthalUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = MultiplayerAthal;
+			};
+			name = Debug;
+		};
+		3FBA00B42ED2D57300FE18F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RTD.MultiplayerAthalUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TEST_TARGET_NAME = MultiplayerAthal;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3FBA00862ED2D57200FE18F0 /* Build configuration list for PBXProject "MultiplayerAthal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FBA00AA2ED2D57300FE18F0 /* Debug */,
+				3FBA00AB2ED2D57300FE18F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FBA00AC2ED2D57300FE18F0 /* Build configuration list for PBXNativeTarget "MultiplayerAthal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FBA00AD2ED2D57300FE18F0 /* Debug */,
+				3FBA00AE2ED2D57300FE18F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FBA00AF2ED2D57300FE18F0 /* Build configuration list for PBXNativeTarget "MultiplayerAthalTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FBA00B02ED2D57300FE18F0 /* Debug */,
+				3FBA00B12ED2D57300FE18F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FBA00B22ED2D57300FE18F0 /* Build configuration list for PBXNativeTarget "MultiplayerAthalUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FBA00B32ED2D57300FE18F0 /* Debug */,
+				3FBA00B42ED2D57300FE18F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3FBA00832ED2D57200FE18F0 /* Project object */;
+}
